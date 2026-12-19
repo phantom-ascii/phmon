@@ -1,0 +1,5 @@
+use this comand to activate venv
+
+.venv/bin/python -m pip list
+.venv/bin/python app.py
+.venv/bin/textual run --dev app.py
